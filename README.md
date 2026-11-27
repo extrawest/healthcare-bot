@@ -13,6 +13,10 @@ appointments) and stores them in Qdrant. A JavaScript port of the FutureSmart tu
 [Integrating Mem0 with LangChain](https://blog.futuresmart.ai/integrating-mem0-with-langchain),
 with Gemini instead of OpenAI and a UI on top.
 
+## Demo
+
+https://github.com/user-attachments/assets/37ced22f-8471-47d9-b617-38c6ab592e5e
+
 ![Chat on the left, the patient's memories on the right](docs/app.png)
 
 ## How it works
